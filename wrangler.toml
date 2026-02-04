@@ -1,0 +1,20 @@
+name = "epusdt-workers-test-2"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+APP_NAME = "epusdt-workers-test-2"
+APP_URI = "https://epusdt.localhost"
+APP_DEBUG = "true"
+API_AUTH_TOKEN = "xxxxxxxxxx"
+TG_BOT_TOKEN = "0000000:xxxxxxxxxxxxxxxx"
+TG_MANAGE = "xxxxxxxx"
+ORDER_EXPIRATION_TIME = "1440"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "epusdt-workers-test-2"
+database_id = "5e5a2e90-1fff-4207-960d-30e3c508c4cb"
+
+[triggers]
+crons = ["* * * * *"]
